@@ -1,0 +1,6 @@
+{
+  "name": "VlogSpark",
+  "description": "Create faceless vlogs with optional portrait overlays, auto-generated captions, background music, and interactive live crowd polls across all categories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
